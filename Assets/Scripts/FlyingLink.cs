@@ -16,7 +16,7 @@ public class FlyingLink : MonoBehaviour
 
         if (Input.GetKey(KeyCode.Space))
         {
-            _rbPlayer.linearVelocity = new Vector2(0f, 4f);
+            _rbPlayer.linearVelocityY = 4f;
         }
 
 
